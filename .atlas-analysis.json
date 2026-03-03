@@ -1,0 +1,100 @@
+{
+  "projectType": "saas",
+  "projectName": "Open Stellar",
+  "projectDescription": "AI-powered Moltbot gateway running on Cloudflare Workers with interactive visualization and Stellar blockchain integration",
+  "theme": "aspen",
+  "primaryColor": "#22d3ee",
+  "lightColor": "#34d399",
+  "darkColor": "#a78bfa",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "architecture"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/cloudflare-workers",
+              "deployment/local-development",
+              "deployment/docker"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "configuration/environment-variables",
+              "configuration/moltbot-gateway",
+              "configuration/stellar-integration"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "features/ai-agents",
+              "features/visualization",
+              "features/stellar-wallet",
+              "features/districts"
+            ]
+          },
+          {
+            "group": "Development",
+            "pages": [
+              "development/project-structure",
+              "development/adding-features",
+              "development/testing"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Stellar API",
+            "pages": [
+              "api/stellar/balance",
+              "api/stellar/fund",
+              "api/stellar/build-transaction",
+              "api/stellar/submit-transaction"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "api/environment-schema",
+              "api/moltbot-config"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Cloudflare Workers deployment with sandbox containers",
+    "Groq LLM integration with multiple models (Llama 3.3 70B, Mixtral 8x7B)",
+    "Interactive pixel city visualization with AI agents",
+    "Stellar blockchain wallet integration for agent transactions",
+    "Real-time agent simulation with skills and task progression",
+    "Multi-district architecture (Data Center, Comm Hub, Processing, Defense, Research)",
+    "WebSocket support for real-time communication",
+    "R2 storage for persistent chat history"
+  ],
+  "publicApiSurface": [
+    "POST /api/stellar/balance - Get Stellar account balance",
+    "POST /api/stellar/fund - Fund account via Friendbot",
+    "POST /api/stellar/build-tx - Build transaction for signing",
+    "POST /api/stellar/submit-tx - Submit signed transaction",
+    "MOLTBOT_GATEWAY_TOKEN - Gateway authentication token",
+    "DEV_MODE - Development mode toggle",
+    "OPENAI_API_KEY - Groq API key (OpenAI compatible)",
+    "OPENAI_BASE_URL - Groq API endpoint"
+  ]
+}
